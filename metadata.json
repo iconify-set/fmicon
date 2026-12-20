@@ -1,0 +1,11 @@
+{
+    "suffixes": {
+        "": "Linear",
+        "bold": "Bold",
+        "broken": "Broken",
+        "bulk": "Bulk",
+        "duotone": "Duotone",
+        "outline": "Outline",
+        "twotone": "Twotone"
+    }
+}
